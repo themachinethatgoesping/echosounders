@@ -161,15 +161,49 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_s
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_get_yaw_rate_tensor = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_operator_array = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_operator_array_2 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_sensor_data = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_sensor_data_2 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_SKMSamplesContainerT_set_sensor_data = R"doc()doc";
 

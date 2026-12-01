@@ -1,4 +1,4 @@
-//sourcehash: 634392406b7d1cc7d45d82580554a337d5b28ef3c33728a0f38b474d102542a9
+//sourcehash: 8bbf2094f151301f6869c498749dc6512f24cb4d8a3f93aa303fe686d842ef11
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_gsf_types_hpp_90_68 = R"doc()doc";
 
 
 

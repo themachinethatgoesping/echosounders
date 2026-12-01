@@ -47,9 +47,14 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_dat
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_FileCache_2 = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS_NOT_CONST = R"doc()doc";
-
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_add_to_cache = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the to_binary
+function.        \ This function is called binary because the
+to_binary function object is used                \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_cache_buffer = R"doc()doc";
 
@@ -59,6 +64,22 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_dat
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_file_size = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_from_file =
 R"doc(Create a FileCache from a file
 
@@ -66,7 +87,9 @@ Args:
     index_path: Path to the cache file to read
 
 Returns:
-    FileCache object created from the file)doc";
+    FileCache object created from the file
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_from_stream =
 R"doc(Create a FileCache from a stream
@@ -75,7 +98,9 @@ Args:
     is: Input stream to read from
 
 Returns:
-    FileCache object created from the stream)doc";
+    FileCache object created from the stream
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_get_cache_buffer = R"doc()doc";
 
@@ -102,7 +127,26 @@ Args:
     name: Name of the cache entry to check
 
 Returns:
-    true if the cache entry exists)doc";
+    true if the cache entry exists
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_operator_eq = R"doc()doc";
 
@@ -114,7 +158,24 @@ Args:
 
 Returns:
     true if the path contains a valid cache file matching this
-    FileCache)doc";
+    FileCache
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_printer =
 R"doc(Create ObjectPrinter for this FileCache
@@ -124,26 +185,34 @@ Args:
     superscript_exponents: Whether to use superscript for exponents
 
 Returns:
-    ObjectPrinter configured for this FileCache)doc";
+    ObjectPrinter configured for this FileCache
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_read_cache_buffer_from_stream =
 R"doc(Read cache buffer from stream
 
 Args:
-    is: Input stream to read from)doc";
+    is: Input stream to read from
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_read_cache_buffer_from_stream_2 =
 R"doc(Read cache buffer from stream for specific cache keys
 
 Args:
     is: Input stream to read from
-    cache_keys: Vector of cache keys to load)doc";
+    cache_keys: Vector of cache keys to load
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_read_check_type_id =
 R"doc(Read and verify type ID from stream
 
 Args:
-    is: Input stream to read from)doc";
+    is: Input stream to read from
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_read_check_type_version =
 R"doc(Read and verify type version from stream
@@ -152,19 +221,47 @@ Args:
     is: Input stream to read from
 
 Returns:
-    true if version is correct)doc";
+    true if version is correct
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_read_header_content_from_stream =
+R"doc(Read header content from stream
+
+Args:
+    is: Input stream to read from
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_remove_from_cache =
 R"doc(Remove a cache entry and all entries added after it
 
 Args:
-    name: Name of the cache entry to remove)doc";
+    name: Name of the cache entry to remove
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_to_stream =
 R"doc(Write the FileCache to a stream
 
 Args:
-    os: Output stream to write to)doc";
+    os: Output stream to write to
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_update_file =
 R"doc(Update or create the cache file at the specified path
@@ -172,19 +269,25 @@ R"doc(Update or create the cache file at the specified path
 Args:
     index_path: Path where to write the cache file
     emulate_only: If true, only simulate the update without actually
-                  writing)doc";
+                  writing
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_write_type_id =
 R"doc(Write type ID to stream
 
 Args:
-    os: Output stream to write to)doc";
+    os: Output stream to write to
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datatypes_FileCache_write_type_version =
 R"doc(Write type version to stream
 
 Args:
-    os: Output stream to write to)doc";
+    os: Output stream to write to
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

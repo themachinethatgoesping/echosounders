@@ -208,6 +208,7 @@ class SSoundVelocityTransducer : public KMALLDatagram
 } // namespace echosounders
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template class themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::kmall::datagrams::SSoundVelocityTransducer::
         t_sensor_format,

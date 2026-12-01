@@ -5,6 +5,7 @@
 // SPDX-License-Identifier: MPL-2.0
 
 #include "types.hpp"
+#include <magic_enum/magic_enum.hpp>
 
 namespace themachinethatgoesping {
 namespace echosounders {

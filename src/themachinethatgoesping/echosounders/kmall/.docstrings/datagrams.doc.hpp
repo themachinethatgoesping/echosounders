@@ -62,7 +62,9 @@ Template Args:
     t_ProgressBar: 
 
 Returns:
-    I_ProgressBar&)doc";
+    I_ProgressBar&
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLSkipDataFactory = R"doc()doc";
 

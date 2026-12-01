@@ -1,4 +1,4 @@
-//sourcehash: 935a10f20ce1c05c513b8d7bee25120abfe2a1607d73d890d98eb6af6115a436
+//sourcehash: e293d3cd7ac75d547158fd3e3d12c34eaf8715fc8bf7b2b4ff32ad6da7c183df
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_types_hpp_376_68 = R"doc()doc";
 
 
 
@@ -49,29 +48,38 @@ static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounder
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_S7KDatagram_type_from_string =
 R"doc(Parse a record type identifier from its string representation.
+
 Args:
     value: String containing either the decimal record number (e.g.
            "7027") or the record name (e.g. "RawDetectionData").
 
 Returns:
-    Parsed record type identifier.)doc";
+    Parsed record type identifier.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagram_identifier_is_known =
 R"doc(Test if a record type identifier is a known/named 7k record type.
+
 Args:
     value: Record type identifier.
 
 Returns:
-    true if the identifier is a named record type, false otherwise.)doc";
+    true if the identifier is a named record type, false otherwise.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagram_type_to_string =
 R"doc(Convert a record type identifier to a descriptive name.
+
 Args:
     value: Record type identifier.
 
 Returns:
     The record type name (e.g. "RawDetectionData") or "unknown" if not
-    a named type.)doc";
+    a named type.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_t_S7KDatagramIdentifier =
 R"doc(7k record type identifiers (the "record type" field of the Data Record

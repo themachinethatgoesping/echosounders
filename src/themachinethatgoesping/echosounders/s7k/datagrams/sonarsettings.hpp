@@ -326,6 +326,7 @@ class SonarSettings : public S7KDatagram
 } // namespace themachinethatgoesping
 
 // ----- explicit template instantiation (defined in sonarsettings.cpp) -----
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template struct themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::s7k::datagrams::SonarSettings::t_tx_pulse_type,
     themachinethatgoesping::echosounders::s7k::datagrams::SonarSettings::t_tx_pulse_type_values

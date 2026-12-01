@@ -14,6 +14,7 @@
 #include <vector>
 
 #include <fmt/format.h>
+#include <magic_enum/magic_enum.hpp>
 
 /* themachinethatgoesping includes */
 #include <themachinethatgoesping/navigation/navigationinterpolatorlatlon.hpp>

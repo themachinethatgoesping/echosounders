@@ -60,7 +60,9 @@ It can be overridden with
 set_use_surface_sound_speed_in_sound_velocity_profile().
 
 Returns:
-    true if the surface sound speed should be used, false otherwise.)doc";
+    true if the surface sound speed should be used, false otherwise.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datainterfaces_I_ConfigurationDataInterfacePerFile_init_from_file = R"doc()doc";
 
@@ -86,7 +88,9 @@ tracing.
 Args:
     use_surface_sound_speed: true to use the surface sound speed,
                              false to raytrace the archived profile as
-                             is.)doc";
+                             is.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datainterfaces_I_ConfigurationDataInterfacePerFile_use_surface_sound_speed_in_sound_velocity_profile =
 R"doc(Whether the measured transducer/surface sound speed should be

@@ -14,7 +14,6 @@
 #include <vector>
 
 #include <fmt/format.h>
-#include <magic_enum/magic_enum.hpp>
 #include <themachinethatgoesping/tools/classhelper/option.hpp>
 
 /**
@@ -162,6 +161,7 @@ std::vector<std::string> datagram_identifiers_to_string(
 } // namespace themachinethatgoesping
 
 
+// IGNORE_DOC:mkd_doc_Option
 extern template class themachinethatgoesping::tools::classhelper::Option<
     themachinethatgoesping::echosounders::kongsbergall::t_KongsbergAllDatagramIdentifier>;
 

@@ -152,6 +152,7 @@ class MatchFilter : public S7KDatagram
 } // namespace themachinethatgoesping
 
 // ----- explicit template instantiation (defined in matchfilter.cpp) -----
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template struct themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::s7k::datagrams::MatchFilter::t_operation,
     themachinethatgoesping::echosounders::s7k::datagrams::MatchFilter::t_operation_values.size(),

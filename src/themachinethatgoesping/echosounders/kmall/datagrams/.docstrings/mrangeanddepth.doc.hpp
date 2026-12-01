@@ -45,13 +45,36 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_M
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_MRangeAndDepth = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_MRangeAndDepth_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_bytes_datagram_check = R"doc(Each datagram ends with the size of the datagram for integrity check)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_extra_det_class_info = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_extra_det_class_info_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_from_stream = R"doc()doc";
 
@@ -75,11 +98,43 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_M
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_get_tx_sectors = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_ping_info = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_ping_info_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_printer = R"doc()doc";
 
@@ -120,6 +175,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_M
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_soundings = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_soundings_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_MRangeAndDepth_to_stream = R"doc()doc";
 

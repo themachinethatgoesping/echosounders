@@ -1,4 +1,4 @@
-//sourcehash: ce69ff370db23dff95e09fb31f45b85ab62e6ef682a1a3f55a2b3c725db0e5b8
+//sourcehash: 832e1f61e5d075f2aef6d14f36ac6443835956935dade5c93f5e5d1a43e1e732
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,9 +41,7 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kmall_types_hpp_265_67 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kmall_types_hpp_274_67 = R"doc()doc";
 
 
 
@@ -51,11 +49,14 @@ static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_KMALLDatagram_type_from_string =
 R"doc(Parse datagram type from string representation.
+
 Args:
     value: String view containing decimal representation.
 
 Returns:
-    Parsed datagram type numeric value.)doc";
+    Parsed datagram type numeric value.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_KMALLUnknownFormatter =
 R"doc(Inverts c_chars2Int: recovers the 4-char KMALL code from a raw
@@ -67,19 +68,25 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_c_chars2Int
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagram_type_to_string =
 R"doc(Convert datagram type from uint32_t to string representation.
+
 Args:
     value: Datagram type as uint32_t.
 
 Returns:
-    String representation (decimal) of the datagram type.)doc";
+    String representation (decimal) of the datagram type.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagram_type_to_string_2 =
 R"doc(Convert datagram type identifier to string representation.
+
 Args:
     value: Datagram type identifier enum.
 
 Returns:
-    String representation (decimal) of the datagram type.)doc";
+    String representation (decimal) of the datagram type.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_t_KMALLDatagramIdentifier = R"doc()doc";
 

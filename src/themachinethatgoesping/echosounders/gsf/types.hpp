@@ -87,6 +87,7 @@ inline std::string datagram_identifier_info(gsf::t_GSFDatagramIdentifier datagra
 } // namespace echosounders
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_Option
 extern template struct themachinethatgoesping::tools::classhelper::Option<
     themachinethatgoesping::echosounders::gsf::t_GSFDatagramIdentifier,
     themachinethatgoesping::echosounders::gsf::t_GSFDatagramIdentifier::unspecified>;

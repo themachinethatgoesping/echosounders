@@ -63,7 +63,9 @@ represented as a Python enum), so it never fails when a file contains
 an unknown/proprietary record type.
 
 Returns:
-    std::map<std::string, size_t>)doc";
+    std::map<std::string, size_t>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_datagram_infos = R"doc()doc";
 
@@ -75,11 +77,30 @@ Robust against unknown/proprietary record types (see
 count_datagrams_per_type_as_string).
 
 Returns:
-    std::vector<std::string>)doc";
+    std::vector<std::string>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_get_datagram_infos = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_get_sorted_by_time = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_name = R"doc()doc";
 
@@ -88,6 +109,21 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_dat
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_operator_call_2 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_operator_call_3 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_printer = R"doc()doc";
 
@@ -106,20 +142,24 @@ should be sorted_in_time
 
 Args:
     max_time_diff_seconds:: maximum time difference between two
-                          subsequent datagrams in seconds
+                            subsequent datagrams in seconds
 
 Returns:
-    std::vector<DatagramContainer>)doc";
+    std::vector<DatagramContainer>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datacontainers_DatagramContainer_timeinfo =
 R"doc(Compute some time statistics for the datagram_infos in the container
 The is_sorted variable is interpreted as follos:
- - 1: the datagram_infos are sorted by time (ascending) - 0: the
-   datagram_infos are not sorted by time
-- -1: the datagram_infos are sorted by time (descending)
+- 1: the datagram_infos are sorted by time (ascending) - 0: the
+  datagram_infos are not sorted by time - -1: the datagram_infos are
+  sorted by time (descending)
 
 Returns:
-    std::tuple<min_timestamp, max_timestamp, is_sorted()>)doc";
+    std::tuple<min_timestamp, max_timestamp, is_sorted()>
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

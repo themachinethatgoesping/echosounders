@@ -1,4 +1,4 @@
-//sourcehash: 1bb05ec97e3b6ea52edabce8d96aeafd1ec8ff6ac65686b9e2eb69845d9c9098
+//sourcehash: 434831898f551192226096c5527d911d51ed0a197409b20e5e2fc5338ad88ad8
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -50,12 +50,16 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_file
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_get_sound_speed_profile =
 R"doc(Return the SoundVelocityProfile (raytracers2) flyweight matching the
 latest profile with timestamp <= ping_time. Same selection logic as
-``get_soundspeed_profile``; depths are absolute (m below sea surface).)doc";
+``get_soundspeed_profile``; depths are absolute (m below sea surface).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_get_sound_speed_profile_datagram =
 R"doc(Same as ``get_soundspeed_profile``; explicit "datagram" naming for
 users who also want the converted ``SoundVelocityProfile``
-(raytracers2) form.)doc";
+(raytracers2) form.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_get_soundspeed_profile =
 R"doc(Return the latest SoundSpeedProfileDatagram with profile timestamp <=
@@ -67,11 +71,15 @@ profile is returned. Throws if no profile is available for this file.
 Args:
     ping_time: Ping timestamp (unix seconds).
     last_index: Stateful search hint (per ping stream) to avoid re-
-                scanning.)doc";
+                scanning.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_has_soundspeed_profiles =
 R"doc(Check whether at least one SoundSpeedProfileDatagram is available for
-this file.)doc";
+this file.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_init_from_file =
 R"doc(Pre-initialize per-file data on the calling thread.
@@ -80,13 +88,17 @@ Overrides the base-class no-op so that sound-speed profiles are
 eagerly loaded when the environment interface is initialized (which
 always happens on the owning thread, before any parallel ping-reading
 tasks are launched).  This prevents concurrent flyweight construction
-and file I/O in the multi-threaded ping-init path.)doc";
+and file I/O in the multi-threaded ping-init path.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_init_soundspeed_profiles =
 R"doc(Read all SoundSpeedProfileDatagrams registered for this file and cache
 them sorted by their profile timestamp.
 
-This function is automatically called by get_soundspeed_profile.)doc";
+This function is automatically called by get_soundspeed_profile.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_filedatainterfaces_KongsbergAllEnvironmentDataInterfacePerFile_printer = R"doc()doc";
 

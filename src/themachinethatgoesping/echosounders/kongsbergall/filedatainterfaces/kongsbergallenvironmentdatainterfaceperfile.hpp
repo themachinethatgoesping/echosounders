@@ -17,7 +17,6 @@
 /* library includes */
 #include <boost/flyweight.hpp>
 #include <fmt/format.h>
-#include <magic_enum/magic_enum.hpp>
 
 /* themachinethatgoesping includes */
 #include <themachinethatgoesping/algorithms/geoprocessing/raytracers2/soundvelocityprofile.hpp>

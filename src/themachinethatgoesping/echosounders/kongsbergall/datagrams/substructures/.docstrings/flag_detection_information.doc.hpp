@@ -1,4 +1,4 @@
-//sourcehash: f0cd24f90366fa5b88c90d68d5b8317340ab31bbf278911631d339ca94c1cfef
+//sourcehash: 2aa217ccd0d64aa21609113ccdf1a6db1ffa5110f30d11c5d816911f2710a985
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kongsbergall_datagrams_substructures_flag_detection_information_hpp_78_67 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_datagrams_substructures_detection_information_get_backscatter_is_compensated =
 R"doc(This function evaluates the detection information flag. If the 4th bit
@@ -50,7 +49,9 @@ the 4th bit is set to 0, the detection is not compensated for beam
 incident angle.
 
 Returns:
-    true false)doc";
+    true false
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_datagrams_substructures_detection_information_get_detection_is_valid =
 R"doc(This function evaluates a detection information flag. If the most
@@ -58,14 +59,18 @@ significant bit is set to 0, the detection is valid. If the most
 significant bit is set to 1, the detection is invalid.
 
 Returns:
-    true false)doc";
+    true false
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_datagrams_substructures_detection_information_get_detection_type =
 R"doc(This function evaluates the detection information flag. The first 3
 bits indicate the type of detection.
 
 Returns:
-    t_DetectionType)doc";
+    t_DetectionType
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_datagrams_substructures_detection_information_t_DetectionType =
 R"doc(The detection_info flag (uint8_t) is used in XYZDatagramBeam and

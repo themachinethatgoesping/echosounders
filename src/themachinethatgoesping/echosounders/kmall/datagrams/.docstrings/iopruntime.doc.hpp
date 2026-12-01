@@ -45,7 +45,14 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_I
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_IOpRuntime = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_IOpRuntime_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_bytes_content = R"doc(bytes of the datagram body)doc";
 
@@ -59,7 +66,25 @@ Args:
 
 Returns:
     std::map<std::string, std::string> Map of parameter names to
-        values)doc";
+    values
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_from_stream = R"doc()doc";
 
@@ -83,7 +108,9 @@ The format contains newline-separated sections with key: value pairs.
 
 Returns:
     std::map<std::string, std::string> Map of parameter names to
-        values)doc";
+    values
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_get_runtime_txt_key_info =
 R"doc(Get human-readable explanation for a runtime_txt key
@@ -93,14 +120,18 @@ Args:
 
 Returns:
     std::string Human-readable explanation, or "Unknown key" if not
-        found)doc";
+    found
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_get_runtime_txt_key_infos =
 R"doc(Get all known runtime_txt key explanations
 
 Returns:
     const std::map<std::string, std::string>& Map of keys to their
-    explanations)doc";
+    explanations
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_get_status = R"doc()doc";
 
@@ -109,13 +140,49 @@ R"doc(Hash the content of the IOpRuntime datagram (excluding header
 timestamp)
 
 Returns:
-    xxh::hash_t<64> 64-bit hash value)doc";
+    xxh::hash_t<64> 64-bit hash value
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_info = R"doc(Information. For future use.)doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_read = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_runtime_txt = R"doc(Runtime parameters as text format.)doc";
 
@@ -126,6 +193,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_I
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_set_status = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_status = R"doc(Status. For future use.)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_IOpRuntime_to_stream = R"doc()doc";
 
@@ -140,7 +221,9 @@ Args:
     data: 
 
 Returns:
-    std::size_t)doc";
+    std::size_t
+
+)doc";
 
 #if defined(__GNUG__)
 #pragma GCC diagnostic pop

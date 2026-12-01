@@ -1,4 +1,4 @@
-//sourcehash: 20964bae6d793095f55162a5d0b65dd3d7fdc2c2b6e79476dc91419221ac2a14
+//sourcehash: 90ecdcac85369b2d9004d9a8ef0595547bfc7f287cb33e9fa69e55f8099c6bf6
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kmall_datagrams_skmbinary_hpp_320_67 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary = R"doc(Clock datagrams)doc";
 
@@ -121,6 +120,23 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_heave_m = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_latitude_deg = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_latitude_error_m = R"doc()doc";
@@ -138,6 +154,21 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_pitch_error_deg = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_pitch_rate = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMBinary_printer = R"doc()doc";
 
@@ -199,7 +230,39 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMDelayedHeave_get_sensor_timestamp = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMDelayedHeave_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMDelayedHeave_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMDelayedHeave_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_KMDelayedHeave_printer = R"doc()doc";
 
@@ -209,7 +272,26 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMBinary = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMBinary_2 = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMSample = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMSample_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMSample_km_binary = R"doc()doc";
 
@@ -217,13 +299,49 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMSample_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMSample_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_SKMSample_printer = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_bytes_datagram_check = R"doc(Each datagram ends with the size of the datagram for integrity check)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_content = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_from_stream = R"doc()doc";
 
@@ -265,9 +383,43 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_get_sensor_system = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_read = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_sensor_data = R"doc()doc";
 
@@ -322,6 +474,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_t_sensor_format_Seapath_binary_23 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_t_sensor_format_Seapath_binary_26 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SKMBinary_to_stream = R"doc()doc";
 

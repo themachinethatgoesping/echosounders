@@ -259,6 +259,7 @@ class Position : public S7KDatagram
 } // namespace themachinethatgoesping
 
 // ----- explicit template instantiation (defined in position.cpp) -----
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template struct themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::s7k::datagrams::Position::t_position_type_flag,
     themachinethatgoesping::echosounders::s7k::datagrams::Position::t_position_type_flag_values

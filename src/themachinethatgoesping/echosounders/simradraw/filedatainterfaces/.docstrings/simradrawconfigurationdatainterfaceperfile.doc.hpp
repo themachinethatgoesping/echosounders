@@ -1,4 +1,4 @@
-//sourcehash: 3cbd7a85542d1a826350a276bb4b99d64075338d0f11a1991fa279c03b88ab0f
+//sourcehash: e6a3421b02b8dedc912fa9e872ec55e74b8251beff409b08b48f5c7ca3ad39eb
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -50,7 +50,9 @@ R"doc(Return all attitude sources registered in the configuration datagram
 (sorted by priority)
 
 Returns:
-    std::vector<XML_Configuration_Sensor>)doc";
+    std::vector<XML_Configuration_Sensor>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_filedatainterfaces_SimradRawConfigurationDataInterfacePerFile_get_configuration_datagram = R"doc()doc";
 
@@ -59,21 +61,27 @@ R"doc(Return all depth sources registered in the configuration datagram
 (sorted by priority)
 
 Returns:
-    std::vector<XML_Configuration_Sensor>)doc";
+    std::vector<XML_Configuration_Sensor>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_filedatainterfaces_SimradRawConfigurationDataInterfacePerFile_get_heading_sources =
 R"doc(Return all heading sources registered in the configuration datagram
 (sorted by priority)
 
 Returns:
-    std::vector<XML_Configuration_Sensor>)doc";
+    std::vector<XML_Configuration_Sensor>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_filedatainterfaces_SimradRawConfigurationDataInterfacePerFile_get_position_sources =
 R"doc(Return all position sources registered in the configuration datagram
 (sorted by priority)
 
 Returns:
-    std::vector<XML_Configuration_Sensor>)doc";
+    std::vector<XML_Configuration_Sensor>
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_filedatainterfaces_SimradRawConfigurationDataInterfacePerFile_printer = R"doc()doc";
 

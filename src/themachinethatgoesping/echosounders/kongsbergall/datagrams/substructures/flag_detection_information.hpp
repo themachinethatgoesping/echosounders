@@ -75,6 +75,7 @@ bool get_backscatter_is_compensated(uint8_t detection_info);
 } // namespace echosounders
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_Option
 extern template class themachinethatgoesping::tools::classhelper::Option<
     themachinethatgoesping::echosounders::kongsbergall::datagrams::substructures::detection_information::
         t_DetectionType>;

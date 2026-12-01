@@ -1,4 +1,4 @@
-//sourcehash: 2a83ad18d297baf515d9049e7f8396e5547420c6781649a25496a0c47b8b7188
+//sourcehash: 414010bf0c94c94c2f87ddf89f4fed92bc8b717a03826aa263b326d849a80bb5
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,56 +41,73 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_simradraw_types_hpp_144_67 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_datagram_identifier_info =
 R"doc(Get descriptive information about a datagram type.
+
 Args:
     datagram_type: Datagram identifier.
 
 Returns:
-    Human-readable description.)doc";
+    Human-readable description.
+
+)doc";
 
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_datagram_identifiers_to_string =
 R"doc(Convert vector of datagram identifiers to vector of strings.
+
 Args:
     values: Vector of identifiers.
 
 Returns:
-    Vector of decimal string representations.)doc";
+    Vector of decimal string representations.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_datagram_identifiers_to_string_2 =
 R"doc(Convert set of datagram identifiers to vector of strings.
+
 Args:
     values: Set of identifiers.
 
 Returns:
-    Vector of decimal string representations (in set iteration order).)doc";
+    Vector of decimal string representations (in set iteration order).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_SimradRawDatagram_type_from_string =
 R"doc(Parse datagram type from string representation.
+
 Args:
     value: String view containing decimal representation.
 
 Returns:
-    Parsed datagram type numeric value.)doc";
+    Parsed datagram type numeric value.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_datagram_type_to_string =
 R"doc(Convert datagram type from simradraw_long to string representation.
+
 Args:
     value: Datagram type as simradraw_long.
 
 Returns:
-    String representation (decimal) of the datagram type.)doc";
+    String representation (decimal) of the datagram type.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_datagram_type_to_string_2 =
 R"doc(Convert datagram type identifier to string representation.
+
 Args:
     value: Datagram type identifier enum.
 
 Returns:
-    String representation (decimal) of the datagram type.)doc";
+    String representation (decimal) of the datagram type.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_simradraw_t_SimradRawDatagramIdentifier = R"doc(Datagram identifiers used in Simrad raw (EK60/EK80) files.)doc";
 

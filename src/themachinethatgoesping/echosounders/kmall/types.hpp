@@ -13,7 +13,7 @@
 #include <complex>
 
 #include <fmt/format.h>
-#include <magic_enum/magic_enum.hpp>
+
 
 #include <themachinethatgoesping/tools/classhelper/option_frozen.hpp>
 #include <themachinethatgoesping/tools/helper/stringconversion.hpp>
@@ -262,6 +262,7 @@ std::string datagram_identifier_info(kmall::t_KMALLDatagramIdentifier datagram_t
 }
 }
 
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template class themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::kmall::t_KMALLDatagramIdentifier,
     themachinethatgoesping::echosounders::kmall::t_KMALLDatagramIdentifier_values.size(),

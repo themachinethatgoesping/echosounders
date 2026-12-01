@@ -8,7 +8,7 @@
 #include <fmt/format.h>
 #include <set>
 #include <iostream>
-#include <magic_enum/magic_enum.hpp>
+
 #include <frozen/set.h>
 #include <frozen/map.h>
 #include <frozen/unordered_set.h>

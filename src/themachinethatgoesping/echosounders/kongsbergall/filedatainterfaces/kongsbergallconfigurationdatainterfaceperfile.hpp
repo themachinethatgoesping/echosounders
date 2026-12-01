@@ -10,7 +10,6 @@
 #include ".docstrings/kongsbergallconfigurationdatainterfaceperfile.doc.hpp"
 
 /* library includes */
-#include <magic_enum/magic_enum.hpp>
 
 /* std includes */
 #include <algorithm>

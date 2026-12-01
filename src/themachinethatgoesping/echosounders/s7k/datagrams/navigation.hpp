@@ -144,6 +144,7 @@ class Navigation : public S7KDatagram
 } // namespace themachinethatgoesping
 
 // ----- explicit template instantiation (defined in navigation.cpp) -----
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template struct themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::s7k::datagrams::Navigation::t_vertical_reference,
     themachinethatgoesping::echosounders::s7k::datagrams::Navigation::t_vertical_reference_values

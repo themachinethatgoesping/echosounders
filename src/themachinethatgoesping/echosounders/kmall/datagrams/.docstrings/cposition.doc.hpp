@@ -45,6 +45,8 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_C
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_CPosition = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_CPosition_2 = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_Content = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_Content_corrected_lat_deg = R"doc()doc";
@@ -65,11 +67,32 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_C
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_Content_time_from_sensor_sec = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_bytes_datagram_check = R"doc(Each datagram ends with the size of the datagram for integrity check)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_content = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_from_stream = R"doc()doc";
 
@@ -99,7 +122,9 @@ Args:
     format: 
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_get_sensor_timestamp = R"doc()doc";
 
@@ -109,11 +134,45 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_C
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_get_time_from_sensor_sec = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_pos_data_from_sensor = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_read = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_set_bytes_datagram_check = R"doc()doc";
 
@@ -134,6 +193,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_C
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_set_time_from_sensor_nanosec = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_set_time_from_sensor_sec = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_CPosition_to_stream = R"doc()doc";
 

@@ -51,9 +51,16 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_K
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_KMALLDatagram_4 = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_bytes_datagram = R"doc(Number of bytes in datagram including this field)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_check_datagram_identifier = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_compute_size_content = R"doc()doc";
 
@@ -64,6 +71,22 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_K
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_echo_sounder_id =
 R"doc(Echosounder sounder identity (e.g. 124, 304, 712, 2040, 2045 (EM
 2040C) ))doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_from_stream = R"doc()doc";
 
@@ -83,7 +106,9 @@ Args:
     format: 
 
 Returns:
-    std::string)doc";
+    std::string
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_get_echo_sounder_id = R"doc()doc";
 
@@ -95,7 +120,41 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_K
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_get_timestamp = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_kmalldatagram_read = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_printer = R"doc()doc";
 
@@ -120,6 +179,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_K
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_time_nanosec = R"doc(nanoseconds since time_sec)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_time_sec = R"doc(unixtime (seconds since 1970-01-01 00:00:00 UTC))doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_KMALLDatagram_to_stream = R"doc()doc";
 

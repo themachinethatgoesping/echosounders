@@ -45,13 +45,34 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_s
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_MWCRxBeamData = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS_NOT_CONST = R"doc()doc";
-
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_beam_pointing_angle_re_vertical_deg = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the to_binary
+function.        \ This function is called binary because the
+to_binary function object is used                \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_detected_range_in_samples = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_detected_range_in_samples_high_resolution = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_from_stream = R"doc()doc";
 
@@ -63,19 +84,72 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_s
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_number_of_samples = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_rx_beam_phase = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_sample_amplitudes_05dB = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_sample_amplitudes_in_db = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_sample_position = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_samples_are_skipped = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_start_range_sample_number = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_get_transmit_sector_number = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_number_of_samples = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_operator_eq = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_printer = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_read_sample_amplitudes_05dB =
+R"doc(Read and return the sample data. This is useful if the sample data was
+originally skipped
+
+Args:
+    ifs: InputFileHandler stream. Must be the same file the original
+         structure was read from
+
+Returns:
+    xt::xtensor<int8_t, 1>
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_read_sample_amplitudes_05dB_2 =
 R"doc(Read and return the sample data. This function allows for only reading
 a selected number of samples
 
@@ -92,15 +166,53 @@ Args:
               of samples is
 
 Returns:
-    xt::xtensor<int8_t, 1>)doc";
+    xt::xtensor<int8_t, 1>
+
+)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_rx_beam_phase = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_sample_amplitudes_05dB = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_sample_amplitudes_05dB_2 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_sample_pos =
 R"doc(the position of the sample data in the filestream. This is used to
 load skipped sample data.)doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_beam_pointing_angle_re_vertical_deg = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_detected_range_in_samples = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_detected_range_in_samples_high_resolution = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_number_of_samples = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_rx_beam_phase = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_sample_amplitudes_05dB = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_sample_are_skipped = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_start_range_sample_number = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_set_transmit_sector_number = R"doc()doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_start_range_sample_number = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_substructs_MWCRxBeamData_to_stream = R"doc()doc";
 

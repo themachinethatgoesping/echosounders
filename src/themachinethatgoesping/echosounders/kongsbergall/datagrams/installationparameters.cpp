@@ -15,7 +15,6 @@
 
 // external includes
 #include <fmt/format.h>
-#include <magic_enum/magic_enum.hpp>
 
 #include <frozen/string.h>
 

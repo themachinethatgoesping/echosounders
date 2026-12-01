@@ -1,4 +1,4 @@
-//sourcehash: e229847dbc68ea2811846e5c70dd060cccbed0376d69421d3d294d675e85fcc0
+//sourcehash: 08d7cee2fa85e0a7e37842eff8e2899f70b66274b38be09e9b995485a62521dd
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,11 +41,8 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_position_hpp_262_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_position_hpp_269_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_position_hpp_275_68 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position =
 R"doc(7k Position Record (1003) used in conjunction with Record Type 1011
@@ -79,9 +76,32 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Pos
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_Position = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_Position_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_content = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_from_stream = R"doc()doc";
 
@@ -100,16 +120,22 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Pos
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_get_latitude_in_degrees =
 R"doc(Get the latitude in degrees (only meaningful for geographical
 coordinates).
+
 Returns:
-    latitude_or_northing converted from radians to degrees.)doc";
+    latitude_or_northing converted from radians to degrees.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_get_latitude_or_northing = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_get_longitude_in_degrees =
 R"doc(Get the longitude in degrees (only meaningful for geographical
 coordinates).
+
 Returns:
-    longitude_or_easting converted from radians to degrees.)doc";
+    longitude_or_easting converted from radians to degrees.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_get_longitude_or_easting = R"doc()doc";
 
@@ -123,7 +149,39 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Pos
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_get_utm_zone = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_printer = R"doc()doc";
 
@@ -198,6 +256,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Pos
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_t_quality_flag_dead_reckoning = R"doc(dead-reckoning)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_t_quality_flag_navigation = R"doc(navigation data)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Position_to_stream = R"doc()doc";
 

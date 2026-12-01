@@ -1,4 +1,4 @@
-//sourcehash: 80460edd59c03bda5e846cfb999e9a237b4f2450499555d07e7e71b52f530308
+//sourcehash: 0cb32a44d471d481259804204b165491eb02131d880ef9e3b1e14d7a7b916687
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,11 +41,8 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kongsbergall_types_hpp_165_67 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kongsbergall_types_hpp_168_67 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kongsbergall_types_hpp_171_67 = R"doc()doc";
 
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_datagram_identifier_to_string = R"doc()doc";
@@ -91,7 +88,9 @@ Args:
     value: 
 
 Returns:
-    int)doc";
+    int
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kongsbergall_t_KongsbergAllDatagramIdentifier = R"doc()doc";
 

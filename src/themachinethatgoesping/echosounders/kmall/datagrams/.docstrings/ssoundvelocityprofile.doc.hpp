@@ -1,4 +1,4 @@
-//sourcehash: 4c20e741a82c6bf6627d3b949af826775aaba8e93f97ef0e6c8e01ed26fe72b4
+//sourcehash: 068cd0cf0afe1054b2dc472549c820283c04a7d7a97cf3c549d17ba1d7147cd8
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,7 +41,6 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_class_at_themachinethatgoesping_echosounders_kmall_datagrams_ssoundvelocityprofile_hpp_174_67 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile = R"doc(Clock datagrams)doc";
 
@@ -63,7 +62,7 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_SSoundVelocityProfile = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_SSoundVelocityProfile_2 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_SVPPoint = R"doc()doc";
 
@@ -81,9 +80,32 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_SVPPoint_temp_c = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_bytes_datagram_check = R"doc(Each datagram ends with the size of the datagram for integrity check)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_content = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_from_stream = R"doc()doc";
 
@@ -121,6 +143,23 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_get_svp_time_sec = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_operator_eq = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_padding =
@@ -128,7 +167,24 @@ R"doc(this package seems to contain unreported bytes, we store the in string
 for reading/writing, performance does not matter for this datagram
 since it is not written often)doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_printer = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_read = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_sensor_data = R"doc()doc";
 
@@ -155,6 +211,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_S
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_t_sensor_format_ctd_profile = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_t_sensor_format_sound_velocity_profile = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_kmall_datagrams_SSoundVelocityProfile_to_stream = R"doc()doc";
 

@@ -10,7 +10,6 @@
 #include ".docstrings/kongsbergalldatagramdatainterfaceperfile.doc.hpp"
 
 /* library includes */
-#include <magic_enum/magic_enum.hpp>
 
 /* themachinethatgoesping includes */
 #include <themachinethatgoesping/navigation/navigationinterpolatorlatlon.hpp>

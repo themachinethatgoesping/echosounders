@@ -1,4 +1,4 @@
-//sourcehash: 6a4cde4bc988d35183845d689cbc0f0ca8742866c1aa64ddf1a9759fce1aee74
+//sourcehash: 409755062148bb065e5f15bab9df9a413bcd186a170d07b42e58f1442d6a077f
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,15 +41,10 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_sonarsettings_hpp_329_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_sonarsettings_hpp_336_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_sonarsettings_hpp_344_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_sonarsettings_hpp_351_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_sonarsettings_hpp_359_68 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings = R"doc(7k record SonarSettings)doc";
 
@@ -139,11 +134,34 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Son
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_Content_tx_pulse_width = R"doc(transmit pulse length in seconds)doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
-
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_SonarSettings = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_SonarSettings_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_content = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_from_stream = R"doc()doc";
 
@@ -157,13 +175,17 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Son
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_beamwidth_horizontal_in_degrees =
 R"doc(Get the transmit -3dB beam width horizontal in degrees (converted from
-radians).)doc";
+radians).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_beamwidth_vertical = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_beamwidth_vertical_in_degrees =
 R"doc(Get the transmit -3dB beam width vertical in degrees (converted from
-radians).)doc";
+radians).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_checksum = R"doc()doc";
 
@@ -227,13 +249,17 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Son
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_steering_horizontal_in_degrees =
 R"doc(Get the transmit steering angle horizontal in degrees (converted from
-radians).)doc";
+radians).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_steering_vertical = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_steering_vertical_in_degrees =
 R"doc(Get the transmit steering angle vertical in degrees (converted from
-radians).)doc";
+radians).
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_transmit_flags = R"doc()doc";
 
@@ -247,7 +273,39 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Son
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_get_tx_pulse_width = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_printer = R"doc()doc";
 
@@ -374,6 +432,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Son
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_t_tx_pulse_type_chirp = R"doc(linear chirp (FM))doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_t_tx_pulse_type_cw = R"doc(CW)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_SonarSettings_to_stream = R"doc()doc";
 

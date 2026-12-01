@@ -70,7 +70,9 @@ runtime parameters, sound-speed profiles) on the owning thread,
 ensuring that their initialization is sequential and therefore avoids
 concurrent file I/O or concurrent flyweight-factory access.
 
-The default implementation is a no-op.)doc";
+The default implementation is a no-op.
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_filetemplates_datainterfaces_I_PingDataInterfacePerFile_init_from_file = R"doc()doc";
 

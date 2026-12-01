@@ -9,9 +9,6 @@
 /* generated doc strings */
 #include ".docstrings/simradrawpingdatainterface.doc.hpp"
 
-/* library includes */
-#include <magic_enum/magic_enum.hpp>
-
 /* themachinethatgoesping includes */
 #include <themachinethatgoesping/tools/classhelper/objectprinter.hpp>
 

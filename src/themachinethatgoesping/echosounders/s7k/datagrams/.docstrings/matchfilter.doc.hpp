@@ -1,4 +1,4 @@
-//sourcehash: 33e7e2e1b79d65fed5c3615caa559cf90dd3fdc9026549bdd951a230c708f1a4
+//sourcehash: 1dbf12a5be2c7794ffc83b2c5ad21e32a55b4b85d3e57b7030439385e55a2669
 
 /*
   This file contains docstrings for use in the Python bindings.
@@ -41,9 +41,7 @@
 #endif
 
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_matchfilter_hpp_155_68 = R"doc()doc";
 
-static const char *mkd_doc__unnamed_struct_at_themachinethatgoesping_echosounders_s7k_datagrams_matchfilter_hpp_161_68 = R"doc()doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter = R"doc(7k record MatchFilter)doc";
 
@@ -73,9 +71,32 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Mat
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_MatchFilter = R"doc()doc";
 
-static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_STREAM_DEFAULT_TOFROM_BINARY_FUNCTIONS = R"doc()doc";
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_MatchFilter_2 = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_binary_hash =
+R"doc(compute a 64 bit hash of the object using xxhash and the       \
+to_binary function. This  function is called binary because the
+\ to_binary  function of the object is used
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_content = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_from_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    check_buffer_is_read_completely: variable for interface
+                                     compatibility, does not do    \
+                                     anything
+                                     \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_from_stream = R"doc()doc";
 
@@ -101,7 +122,39 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Mat
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_get_window_type = R"doc()doc";
 
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_info_string =
+R"doc(                                                                                           \
+return an info string using the class __printer__ object
+\
+
+Args:
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+Returns:
+    std::string
+    \
+
+)doc";
+
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_operator_eq = R"doc()doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_print =
+R"doc(                                                                                           \
+print the object information to the given outpustream
+\ \
+
+Args:
+    os: output stream, e.g. file stream or std::out or std::cerr
+        \
+    float_precision: number of digits for floating point values
+                     \
+    superscript_exponents: print exponents in superscript
+                           \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_printer = R"doc()doc";
 
@@ -144,6 +197,20 @@ static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_Mat
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_t_window_type_taylor = R"doc(X (Taylor))doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_t_window_type_triangular = R"doc(triangular)doc";
+
+static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_to_binary =
+R"doc(convert object to vector of bytes
+\ \
+
+Args:
+    resize_buffer: variable for interface compatibility, does not do
+                   anything             \ \
+
+Returns:
+    vector of bytes
+    \
+
+)doc";
 
 static const char *mkd_doc_themachinethatgoesping_echosounders_s7k_datagrams_MatchFilter_to_stream = R"doc()doc";
 

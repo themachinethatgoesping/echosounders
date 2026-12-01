@@ -98,6 +98,7 @@ class ExtraParameters : public KongsbergAllDatagram
 } // namespace echosounders
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_Option
 extern template class themachinethatgoesping::tools::classhelper::Option<
     themachinethatgoesping::echosounders::kongsbergall::datagrams::ExtraParameters::
         t_ContentIdentifier>;

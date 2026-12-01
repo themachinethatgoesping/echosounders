@@ -373,6 +373,7 @@ inline std::string datagram_identifier_info(s7k::t_S7KDatagramIdentifier datagra
 } // namespace echosounders
 } // namespace themachinethatgoesping
 
+// IGNORE_DOC:mkd_doc_OptionFrozen
 extern template struct themachinethatgoesping::tools::classhelper::OptionFrozen<
     themachinethatgoesping::echosounders::s7k::t_S7KDatagramIdentifier,
     themachinethatgoesping::echosounders::s7k::t_S7KDatagramIdentifier_values.size(),
