@@ -69,13 +69,16 @@ class KMALLPingWatercolumn
     std::string class_name() const override { return "KMALLPingWatercolumn"; }
 
   public:
-    KMALLPingWatercolumn(std::shared_ptr<t_rawdata>                          file_data,
+    KMALLPingWatercolumn(std::shared_ptr<t_rawdata>                           file_data,
                          std::shared_ptr<pingprocessing::datatypes::PingInfo> ping_info = nullptr)
         : t_base1(std::move(ping_info))
         , t_base2(std::move(file_data))
     {
     }
     virtual ~KMALLPingWatercolumn() = default;
+
+    // --- MBES Detection infos --- interfaces
+    //auto get_ref_ping_timestamp() const override { return this->get_ping_info().get_timestamp(); }
 
     // --- sector infos ---
 
@@ -88,7 +91,10 @@ class KMALLPingWatercolumn
     bool has_tx_sector_per_beam_legacy() const { return has_tx_signal_parameters_legacy(); }
     bool has_number_of_beams_legacy() const { return has_tx_signal_parameters_legacy(); }
 
-    bool has_beam_crosstrack_angles_legacy() const override { return has_tx_signal_parameters_legacy(); }
+    bool has_beam_crosstrack_angles_legacy() const override
+    {
+        return has_tx_signal_parameters_legacy();
+    }
     // kmall MWC beamPointAngVertDeg is gravity-referenced (re vertical), not vessel-frame
     bool has_beam_crosstrack_angles_in_world_frame() const override { return true; }
 
@@ -298,7 +304,8 @@ class KMALLPingWatercolumn
     }
 
     template<typename t_value>
-    xt::xtensor<t_value, 2> get_raw_amplitudes(const algorithms::pingtools::BeamSampleSelection& selection)
+    xt::xtensor<t_value, 2> get_raw_amplitudes(
+        const algorithms::pingtools::BeamSampleSelection& selection)
     {
         auto& wcinfos = _file_data->get_wcinfos();
 
@@ -369,8 +376,9 @@ class KMALLPingWatercolumn
         return bottom_range_samples;
     }
 
-    // get_watercolumn_calibration() / get_multisectorwatercolumn_calibration() / update_calibration()
-    // come from the I_PingWatercolumnMultiSectorCalibration CRTP base (covariant specialized return).
+    // get_watercolumn_calibration() / get_multisectorwatercolumn_calibration() /
+    // update_calibration() come from the I_PingWatercolumnMultiSectorCalibration CRTP base
+    // (covariant specialized return).
 
     // ----- objectprinter -----
     tools::classhelper::ObjectPrinter __printer__(unsigned int float_precision,
@@ -383,7 +391,8 @@ class KMALLPingWatercolumn
 
         auto& wcinfos = _file_data->get_wcinfos();
 
-        printer.register_container("beam_crosstrack_angles", wcinfos.get_beam_crosstrack_angles_legacy());
+        printer.register_container("beam_crosstrack_angles",
+                                   wcinfos.get_beam_crosstrack_angles_legacy());
         printer.register_container("start_range_sample_numbers",
                                    wcinfos.get_start_range_sample_numbers());
         printer.register_container("number_of_samples_per_bean",
