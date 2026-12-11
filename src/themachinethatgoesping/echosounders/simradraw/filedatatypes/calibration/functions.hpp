@@ -116,15 +116,27 @@ static inline std::pair<t_xtensor_val, t_xtensor_val> create_linear_chirp_signal
     xt::xtensor<t_float, 1> times =
         xt::linspace<t_float>(t_float(0), t_float(nsamples - 1), nsamples) / sampling_frequency;
 
-    // precompute static factors
-    const t_float chirp_rate  = (f1 - f0) / pulse_duration;
-    const t_float A           = t_float(2) * std::numbers::pi_v<t_float> * f0;
-    const t_float B           = std::numbers::pi_v<t_float> * chirp_rate;
-    const t_float start_phase = start_phase_degrees * std::numbers::pi_v<t_float> / t_float(180.0);
+    // Evaluate the chirp phase (and cos) in double precision regardless of t_float.
+    // The phase argument 2*pi*f0*t reaches hundreds of radians (e.g. ~534 rad for a
+    // 333 kHz, 256 us pulse). Evaluating cos() of such large arguments in float is
+    // numerically ill-conditioned and its result depends on the platform's libm
+    // argument reduction and on FMA contraction of A*times, so the same code produced
+    // different pulses (and thus a different effective pulse duration / hash) across CI
+    // runners. Double precision makes the phase accurate and platform-independent; the
+    // result is cast back to t_float afterwards.
+    const xt::xtensor<double, 1> times_d =
+        xt::linspace<double>(0.0, double(nsamples - 1), nsamples) / double(sampling_frequency);
 
-    // return { std::move(times), xt::sin(start_phase + A * times + B * times * times) };
-    //  matching default scipy/matlab chirp signal that uses cosine
-    return { times, xt::cos(start_phase + A * times + B * times * times) };
+    const double chirp_rate_d  = (double(f1) - double(f0)) / double(pulse_duration);
+    const double A_d           = 2.0 * std::numbers::pi * double(f0);
+    const double B_d           = std::numbers::pi * chirp_rate_d;
+    const double start_phase_d = double(start_phase_degrees) * std::numbers::pi / 180.0;
+
+    // matching default scipy/matlab chirp signal that uses cosine
+    t_xtensor_val amplitudes =
+        xt::cast<t_float>(xt::cos(start_phase_d + A_d * times_d + B_d * times_d * times_d));
+
+    return { std::move(times), std::move(amplitudes) };
 }
 
 /**
